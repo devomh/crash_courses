@@ -13,23 +13,22 @@ To provide a friction-less environment for learning SQL with a focus on **analys
 ## 📂 Course Structure
 The course is divided into 7 modules:
 
-1.  **[01_foundation.md](01_foundation.md)**: Retrieval (SELECT), Filtering (WHERE), and Sorting.
-2.  **[02_aggregation.md](02_aggregation.md)**: Summarizing data (COUNT, SUM, GROUP BY).
-3.  **[03_joins.md](03_joins.md)**: Combining tables (INNER JOIN, LEFT JOIN).
-4.  **[04_advanced_analysis.md](04_advanced_analysis.md)**: Logic (CASE), Subqueries, and CTEs.
-5.  **[05_window_functions.md](05_window_functions.md)**: Advanced analytics (RANK, LEAD, LAG).
-6.  **[06_data_cleaning.md](06_data_cleaning.md)**: String manipulation, Date functions, and Casting.
-7.  **[07_performance_integration.md](07_performance_integration.md)**: Query optimization and Pandas integration.
+1.  **[01_foundation.md](01_foundation.md)**: Retrieval (SELECT), Filtering (WHERE), and Sorting. [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/devomh/crash_courses/blob/main/sql/01_foundation.ipynb)
+2.  **[02_aggregation.md](02_aggregation.md)**: Summarizing data (COUNT, SUM, GROUP BY). [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/devomh/crash_courses/blob/main/sql/02_aggregation.ipynb)
+3.  **[03_joins.md](03_joins.md)**: Combining tables (INNER JOIN, LEFT JOIN). [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/devomh/crash_courses/blob/main/sql/03_joins.ipynb)
+4.  **[04_advanced_analysis.md](04_advanced_analysis.md)**: Logic (CASE), Subqueries, and CTEs. [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/devomh/crash_courses/blob/main/sql/04_advanced_analysis.ipynb)
+5.  **[05_window_functions.md](05_window_functions.md)**: Advanced analytics (RANK, LEAD, LAG). [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/devomh/crash_courses/blob/main/sql/05_window_functions.ipynb)
+6.  **[06_data_cleaning.md](06_data_cleaning.md)**: String manipulation, Date functions, and Casting. [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/devomh/crash_courses/blob/main/sql/06_data_cleaning.ipynb)
+7.  **[07_performance_integration.md](07_performance_integration.md)**: Query optimization and Pandas integration. [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/devomh/crash_courses/blob/main/sql/07_performance_integration.ipynb)
 
 ## 🚀 How to Use This Course
 
 ### Option 1: Google Colab (Recommended for Quick Start)
-1.  Download the `.md` file for the module you want to study.
-2.  Download the `data.sql` file.
-3.  Go to [Google Colab](https://colab.research.google.com/).
-4.  Upload the `.md` file (Colab will automatically treat it as a notebook).
-5.  In the Colab file browser (sidebar), upload the `data.sql` file.
-6.  Run the cells!
+1.  Click on the Colab badge next to any module in the Course Structure section above to open it directly in Google Colab.
+2.  **Important:** You must manually upload the `data.sql` file to Colab for the notebooks to work:
+    *   In the Colab file browser (left sidebar), click the upload icon.
+    *   Upload the `data.sql` file from this repository.
+3.  Run the cells!
 
 ### Option 2: Local Jupyter Environment
 1.  Clone this repository.

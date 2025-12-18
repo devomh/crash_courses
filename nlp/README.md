@@ -12,21 +12,20 @@ To provide a hands-on introduction to Natural Language Processing using modern l
 *   **Interface:** Jupyter Notebooks / Google Colab.
 
 ## 📂 Course Structure
-1.  **[01_preprocessing.md](01_preprocessing.md)**: Cleaning text, Lemmatization, and Regex.
-2.  **[02_vectors.md](02_vectors.md)**: Turning words into numbers (TF-IDF, Bag of Words).
-3.  **[03_classification.md](03_classification.md)**: Building a sentiment analyzer.
-4.  **[04_embeddings.md](04_embeddings.md)**: Semantic meaning with dense vectors.
-5.  **[05_ner.md](05_ner.md)**: Named Entity Recognition (Extracting names, dates, etc.).
-6.  **[06_transformers.md](06_transformers.md)**: Using pre-trained models for Summarization & Translation.
-7.  **[07_rag_intro.md](07_rag_intro.md)**: Introduction to Retrieval-Augmented Generation.
+1.  **[01_preprocessing.md](01_preprocessing.md)**: Cleaning text, Lemmatization, and Regex. [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/devomh/crash_courses/blob/main/nlp/01_preprocessing.ipynb)
+2.  **[02_vectors.md](02_vectors.md)**: Turning words into numbers (TF-IDF, Bag of Words). [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/devomh/crash_courses/blob/main/nlp/02_vectors.ipynb)
+3.  **[03_classification.md](03_classification.md)**: Building a sentiment analyzer. [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/devomh/crash_courses/blob/main/nlp/03_classification.ipynb)
+4.  **[04_embeddings.md](04_embeddings.md)**: Semantic meaning with dense vectors. [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/devomh/crash_courses/blob/main/nlp/04_embeddings.ipynb)
+5.  **[05_ner.md](05_ner.md)**: Named Entity Recognition (Extracting names, dates, etc.). [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/devomh/crash_courses/blob/main/nlp/05_ner.ipynb)
+6.  **[06_transformers.md](06_transformers.md)**: Using pre-trained models for Summarization & Translation. [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/devomh/crash_courses/blob/main/nlp/06_transformers.ipynb)
+7.  **[07_rag_intro.md](07_rag_intro.md)**: Introduction to Retrieval-Augmented Generation. [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/devomh/crash_courses/blob/main/nlp/07_rag_intro.ipynb)
 
 ## 🚀 How to Use
 These files are formatted as **Jupytext Markdown**.
 
 ### Google Colab
-1.  Open [Google Colab](https://colab.research.google.com/).
-2.  Upload the `.md` file for the module you want to study.
-3.  Colab will automatically recognize the code blocks and let you run them.
+1.  Click on the Colab badge next to any module in the Course Structure section above to open it directly in Google Colab.
+2.  Run the cells!
 
 ### Local Environment
 1.  Install the requirements:
