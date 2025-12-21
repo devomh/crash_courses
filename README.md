@@ -4,6 +4,13 @@ A collection of hands-on, fast-paced crash courses designed to get you productiv
 
 ## 📚 Available Courses
 
+### 🌿 [Git Version Control](git/)
+Master Git from installation to advanced workflows. Learn version control, branching strategies, and collaborative development on GitHub. Designed for undergraduate students and professionals new to Git.
+
+**Topics covered:** Setup & configuration, commits & staging, branching & merging, remotes & syncing, undoing changes, rebasing, GitHub workflows, troubleshooting.
+
+**10 modules** • Hands-on exercises • Beginner-friendly • [View Course →](git/)
+
 ### 🗃️ [SQL for Data Science](sql/)
 Learn SQL from basic data retrieval to advanced analytical techniques using DuckDB and Jupyter notebooks. Perfect for data analysis without the overhead of traditional database servers.
 
